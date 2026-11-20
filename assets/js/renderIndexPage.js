@@ -3,7 +3,7 @@
  */
 (function () {
     document.addEventListener("DOMContentLoaded", () => {
-        const container = document.getElementById("services-container");
+        const container = document.getElementById("serviceGrid");
         if (!container) return;
 
         fetch("assets/data/services.json")
@@ -57,31 +57,27 @@
     }
 
     function buildCard(key, service, delay) {
-        const icon = service.features?.[0]?.icon || "bi-code-slash";
-
         return `
-    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="${delay}">
-      <div class="service-card">
-        <a href="service-details.html?service=${key}" class="service-icon">
-          <i class="bi ${icon}"></i>
+      <article class="service-card" id="${key}" data-aos="fade-up" data-aos-delay="${delay}">
+        <div class="service-card-top">
+          <span class="service-number">${service.number}</span>
+          <span class="service-icon" aria-hidden="true">${service.icon}</span>
+        </div>
+        <h3>${service.title}</h3>
+        <p class="service-summary">${service.summary}</p>
+        <div class="service-includes">
+          <span>WHAT CAN BE INCLUDED</span>
+          <ul>${service.includes.map(item => `<li>${item}</li>`).join("")}</ul>
+        </div>
+        <div class="service-price">
+          <span>HOW PRICING WORKS</span>
+          <strong>${service.pricing.title}</strong>
+          <p>${service.pricing.description}</p>
+        </div>
+        <a class="service-link" href="#contact" data-service="${service.title}">
+          Discuss this service <span aria-hidden="true">↗</span>
         </a>
-
-        <h4>
-          <a href="service-details.html?service=${key}">
-            ${service.title}
-          </a>
-        </h4>
-
-        <p  style="display: none;">${service.lead}</p>
-
-        ${service._display.badge ? `<div class="service-badge">${service._display.badge}</div>` : ""}
-
-        <a href="service-details.html?service=${key}" class="service-link">
-          <span>Learn More</span>
-          <i class="bi bi-arrow-right"></i>
-        </a>
-      </div>
-    </div>
+      </article>
   `;
     }
 
