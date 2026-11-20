@@ -71,10 +71,14 @@
         </div>
         <div class="service-price">
           <span>HOW PRICING WORKS</span>
-          <strong>${service.pricing.title}</strong>
-          <p>${service.pricing.description}</p>
+          <strong class="service-price-basis">${service.pricing.title}</strong>
+          <p class="service-price-description">${service.pricing.description}</p>
         </div>
-        <a class="service-link" href="#contact" data-service="${service.title}">
+        <div>
+          <span class="service-starting-price">STARTING PRICE</span>
+          <strong class="service-price-min">From R${service.price.toLocaleString("en-ZA")}</strong>
+        </div>
+          <a class="service-link" href="#contact" data-service="${service.title}">
           Discuss this service <span aria-hidden="true">↗</span>
         </a>
       </article>

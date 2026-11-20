@@ -1,6 +1,7 @@
 {
   "static-website": {
     "number": "01",
+    "price": 500,
     "icon": "↗",
     "category": "Websites",
     "title": "Static websites",
@@ -47,6 +48,7 @@
   },
   "dynamic-website": {
     "number": "02",
+    "price": 5000,
     "icon": "{ }",
     "category": "Websites",
     "title": "Dynamic websites & backends",
@@ -98,6 +100,7 @@
   },
   "hosting-strategy": {
     "number": "03",
+    "price": 500,
     "icon": "⌁",
     "category": "Hosting & Deployment",
     "title": "Hosting strategy",
@@ -149,6 +152,7 @@
   },
   "cicd-pipelines": {
     "number": "04",
+    "price": 2000,
     "icon": "⇧",
     "category": "DevOps & Automation",
     "title": "CI/CD pipelines",
