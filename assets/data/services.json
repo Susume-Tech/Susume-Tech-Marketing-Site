@@ -1,24 +1,24 @@
 {
   "static-website": {
     "number": "01",
-    "price": 500,
+    "price": 1250,
     "icon": "↗",
     "category": "Websites",
     "title": "Static websites",
-    "subtitle": "A clean, responsive website for your organisation.",
-    "lead": "A clean, responsive website that explains what your organisation does and helps the right people get in touch.",
-    "summary": "A clean, responsive website that explains what your organisation does and helps the right people get in touch.",
-    "description": "A focused, responsive website built around your content, design references, and the information your audience needs.",
+    "subtitle": "A polished, responsive one-page website built with HTML and CSS.",
+    "lead": "Get a professional online presence with a single-page website that works well on phones, tablets and computers, without JavaScript functionality or complex animations.",
+    "summary": "A professional, responsive one-page website built with HTML and CSS, without JavaScript functionality or complex animations.",
+    "description": "We design and build a single-page website using semantic HTML and custom CSS, with text and brand assets supplied by you or agreed before work begins. The package includes two rounds of reasonable revisions. It does not include copywriting, logo or brand design, custom illustrations, backend contact forms, authentication, databases, a content management system, additional pages, hosting or domain registration. Extra pages, graphics, copywriting and functionality are quoted separately.",
     "image": "assets/img/services/dev-first-ux.webp",
     "includes": [
-      "Mobile-friendly pages and navigation",
-      "Your content, images and contact information",
-      "A reference-led design or a simple custom layout",
-      "Basic search and social sharing metadata"
+      "Semantic HTML5 website with custom CSS",
+      "Responsive layouts for mobile, tablet and desktop",
+      "Agreed text, branding, images, icons and visual assets",
+      "SEO title and description, canonical URL where applicable, Open Graph metadata and favicon"
     ],
     "pricing": {
-      "title": "Depends on content and design reference",
-      "description": "The number of pages, how ready your content is, and whether you provide a website or design reference all affect the final price."
+      "title": "Fixed base package",
+      "description": "Covers one static HTML and CSS page, responsive layouts & basic metadata. You supply the agreed text and branding assets. Additional pages, copywriting, branding, custom graphics, forms or other functionality are quoted separately; Hosting and domain registration are not included."
     },
     "display": {
       "visible": true,
@@ -26,24 +26,41 @@
     },
     "features": [
       {
-        "icon": "bi-phone",
-        "title": "Mobile-friendly pages and navigation",
-        "text": "Responsive pages and clear navigation across device sizes."
+        "icon": "bi-code-slash",
+        "title": "HTML and CSS website",
+        "text": "A professional site with semantic HTML5 and custom CSS."
       },
       {
-        "icon": "bi-images",
-        "title": "Your content, images and contact information",
-        "text": "Present your organisation and make it easy for visitors to get in touch."
+        "icon": "bi-phone",
+        "title": "Responsive design",
+        "text": "Layouts designed for mobile phones, tablets and desktop screens."
       },
       {
         "icon": "bi-search",
-        "title": "Search and social sharing metadata",
-        "text": "Basic metadata to help pages appear clearly in search and social sharing."
+        "title": "Search and sharing metadata",
+        "text": "Page title, meta description, canonical URL where applicable, Open Graph metadata and favicon."
+      },
+      {
+        "icon": "bi-images",
+        "title": "Agreed visual assets",
+        "text": "Integration of the agreed text, branding, images, icons and other supplied visual assets."
+      },
+      {
+        "icon": "bi-universal-access",
+        "title": "Accessibility and performance basics",
+        "text": "Basic accessibility considerations, image optimisation and performance considerations."
+      },
+      {
+        "icon": "bi-arrow-repeat",
+        "title": "Two revision rounds",
+        "text": "Two rounds of reasonable revisions are included."
       }
     ],
     "facts": {
-      "Pricing": "Depends on content and design reference",
-      "Scope": "Pages, content readiness and design reference"
+      "Base price": "R1,250",
+      "Scope": "One static HTML and CSS page",
+      "Revisions": "Two reasonable rounds",
+      "Not included": "Copywriting, branding, custom graphics, backend forms, authentication, databases, CMS, extra pages, hosting or domain"
     }
   },
   "dynamic-website": {
@@ -65,7 +82,7 @@
     ],
     "pricing": {
       "title": "Quoted around required functionality",
-      "description": "Pricing depends on the features, number of user types, data requirements, integrations and complexity of the workflows."
+      "description": "Pricing depends on the features, number of user types, data requirements, integrations and complexity of the workflows. Hosting and domain registration are not included."
     },
     "display": {
       "visible": true,
@@ -100,24 +117,24 @@
   },
   "hosting-strategy": {
     "number": "03",
-    "price": 500,
+    "price": 800,
     "icon": "⌁",
     "category": "Hosting & Deployment",
-    "title": "Hosting strategy",
-    "subtitle": "Hosting options matched to your requirements and budget.",
-    "lead": "A sensible way to host your website or application, based on your needs and the monthly amount you can spend.",
-    "summary": "A sensible way to host your website or application, based on your needs and the monthly amount you can spend.",
-    "description": "Review your requirements and budget to identify appropriate hosting, domain and deployment options for your website or application.",
+    "title": "Hosting setup",
+    "subtitle": "Get your existing web application and supported database online with suitable hosting providers.",
+    "lead": "We compare managed application hosting (PaaS) and database providers, then deploy your existing application and connect it to your database.",
+    "summary": "Choose suitable application and database hosting, deploy your existing application and connect your domain.",
+    "description": "We select suitable managed application hosting (PaaS) and database providers, provision and configure the database, deploy your existing application, and connect your existing domain. The R800 package assumes the application and database are ready to deploy, the database is supported by the selected provider, and no substantial application changes are needed. It excludes application development or debugging, database migration, complex infrastructure, ongoing monitoring or maintenance, data recovery and backup management. Hosting subscriptions, domain registration and recurring infrastructure costs are paid separately. Migration, application fixes and additional infrastructure are quoted separately.",
     "image": "assets/img/services/cicd-cloud-deployment.webp",
     "includes": [
-      "Review of requirements and expected usage",
-      "Suitable hosting options within your budget",
-      "Domain, DNS and HTTPS planning",
-      "Setup and initial deployment when agreed"
+      "Hosting provider selection: assess requirements and recommend compatible managed application hosting (PaaS) and database providers",
+      "Database provisioning and configuration: set up database settings and credentials, and connect it to the application",
+      "Application deployment and configuration: deploy the existing app, configure environment variables and database connection, and verify startup",
+      "Domain and DNS configuration: point your existing domain to the app, verify DNS and configure HTTPS where supported"
     ],
     "pricing": {
-      "title": "Can be a fixed service fee",
-      "description": "We start with your budget and requirements. Our strategy or setup fee can be fixed, while hosting, domain and other provider charges remain separate."
+      "title": "Fixed setup package: R800",
+      "description": "Includes provider selection, database setup, application deployment and domain/DNS configuration. Requires an existing domain and a deployment-ready app and supported database. Hosting, domain and recurring provider charges are separate. Database migration, application fixes, complex infrastructure, monitoring, maintenance, recovery and backup management are not included and are quoted separately."
     },
     "display": {
       "visible": true,
@@ -125,51 +142,53 @@
     },
     "features": [
       {
-        "icon": "bi-clipboard-data",
-        "title": "Review of requirements and expected usage",
-        "text": "Understand the application needs and expected usage before choosing a host."
-      },
-      {
         "icon": "bi-cloud",
-        "title": "Suitable hosting options within your budget",
-        "text": "Compare options based on your requirements and monthly budget."
+        "title": "Provider selection",
+        "text": "Assess requirements and recommend compatible application and managed database providers based on pricing, resources and scalability."
       },
       {
-        "icon": "bi-globe",
-        "title": "Domain, DNS and HTTPS planning",
-        "text": "Plan domain configuration, DNS and secure connections."
+        "icon": "bi-database",
+        "title": "Database setup",
+        "text": "Provision the database, configure settings and access credentials, and make it accessible to the application."
       },
       {
         "icon": "bi-cloud-upload",
-        "title": "Setup and initial deployment",
-        "text": "Setup and deployment can be included when agreed."
+        "title": "Application deployment",
+        "text": "Deploy the existing application, configure environment variables and its database connection, and verify startup."
+      },
+      {
+        "icon": "bi-globe",
+        "title": "Domain and DNS",
+        "text": "Point your existing domain to the application, verify DNS resolution and configure HTTPS where the provider supports it."
       }
     ],
     "facts": {
-      "Pricing": "Strategy or setup fee can be fixed",
-      "Separate costs": "Hosting, domain and provider charges"
+      "Base price": "R800",
+      "Scope": "One existing application and supported database",
+      "Requirements": "Deployment-ready app and database; existing domain",
+      "Separate costs": "Hosting subscriptions, domain and recurring provider charges",
+      "Not included": "Migration, application fixes, complex infrastructure, monitoring, maintenance, recovery or backup management"
     }
   },
   "cicd-pipelines": {
     "number": "04",
-    "price": 2000,
+    "price": 1000,
     "icon": "⇧",
     "category": "DevOps & Automation",
     "title": "CI/CD pipelines",
-    "subtitle": "Automated build, test and deployment workflows.",
-    "lead": "Automate the process of building, testing and deploying your software using GitHub Actions or GitLab CI.",
-    "summary": "Automate the process of building, testing and deploying your software using GitHub Actions or GitLab CI.",
-    "description": "Practical CI/CD workflows that fit your repository and automate the build, test and deployment steps that make sense for your project.",
+    "subtitle": "Automate linting, deployment and post-deployment availability checks.",
+    "lead": "We configure an agreed CI/CD platform to check code style, deploy your existing application and confirm it is responding after deployment.",
+    "summary": "A minimum viable pipeline for linting, automated deployment and post-deployment availability checks.",
+    "description": "The base package configures linting, automated deployment and an HTTP availability check after deployment using GitHub Actions, GitLab CI or another agreed platform. It assumes one repository, one application, one deployment target, one production environment, a working build process and an existing availability-check endpoint. It does not include writing tests, implementing a health endpoint, database connectivity checks, infrastructure provisioning, multiple environments, rollback or advanced deployment strategies. Existing test automation is available as an optional add-on; test implementation and other additions are scoped and quoted separately. Integration testing is not included.",
     "image": "assets/img/services/cicd-cloud-deployment.webp",
     "includes": [
-      "Review of your existing repository and workflow",
-      "Build and test automation where applicable",
-      "Deployment to agreed environments",
-      "Secrets configuration guidance and handover"
+      "Linting: select and configure a suitable linter; block deployment if linting fails",
+      "Post-deployment health checks: check an existing application URL and fail if it does not respond within the agreed timeout",
+      "Deployment automation: deploy from agreed repository branches, connect the hosting, configure secrets and environment variables, verify deployment, and provide workflow documentation and handover"
     ],
     "pricing": {
-      "title": "Scoped to your repository and workflow",
-      "description": "The price is affected by the project structure, build and test steps, deployment target and number of environments."
+      "title": "Fixed base package: R1,000",
+      "description": "Includes linting, post-deployment HTTP checks and automated deployment. Assumes one repository, application, production environment and target, with an existing build process and HTTP endpoint. Existing test automation is available as an optional add-on; writing tests, advanced deployment strategies and additional environments are quoted separately. Integration tests, infrastructure provisioning and rollback are not included."
     },
     "display": {
       "visible": true,
@@ -178,28 +197,26 @@
     "features": [
       {
         "icon": "bi-git",
-        "title": "Review of your existing repository and workflow",
-        "text": "Understand your project's structure and current delivery process."
+        "title": "Linting",
+        "text": "Choose a suitable linter, run it in the workflow and prevent deployment when linting fails."
       },
       {
-        "icon": "bi-check2-square",
-        "title": "Build and test automation",
-        "text": "Automate relevant build and test steps where applicable."
+        "icon": "bi-activity",
+        "title": "Post-deployment health checks",
+        "text": "Check an existing application URL after deployment and fail the workflow if it does not respond within a reasonable timeout."
       },
       {
         "icon": "bi-cloud-upload",
-        "title": "Deployment to agreed environments",
-        "text": "Configure deployment for the environments agreed for the project."
-      },
-      {
-        "icon": "bi-key",
-        "title": "Secrets configuration guidance and handover",
-        "text": "Provide guidance on secrets configuration and hand over the workflow."
+        "title": "Deployment automation",
+        "text": "Deploy from agreed repository branches to one target, configure required secrets and environment variables, verify deployment, and provide workflow documentation and handover."
       }
     ],
     "facts": {
-      "Pricing": "Scoped to your repository and workflow",
-      "Scope": "Project structure, workflow and environments"
+      "Base price": "R1,000",
+      "Scope": "One repository, application, target and production environment",
+      "Requirements": "Working build process and existing HTTP endpoint",
+      "Optional": "Existing test automation",
+      "Not included": "Writing unit, integration or end-to-end tests, app health endpoints, database checks, infrastructure, extra environments, rollback or advanced deployment"
     }
   }
 }

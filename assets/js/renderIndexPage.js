@@ -57,13 +57,17 @@
     }
 
     function buildCard(key, service, delay) {
+        const detailsUrl = `service-details.html?service=${encodeURIComponent(key)}`;
+
         return `
       <article class="service-card" id="${key}" data-aos="fade-up" data-aos-delay="${delay}">
         <div class="service-card-top">
           <span class="service-number">${service.number}</span>
-          <span class="service-icon" aria-hidden="true">${service.icon}</span>
+          <a class="service-icon-link" href="${detailsUrl}" aria-label="View details for ${service.title}">
+            <span class="service-icon" aria-hidden="true">${service.icon}</span>
+          </a>
         </div>
-        <h3>${service.title}</h3>
+        <h3><a href="${detailsUrl}">${service.title}</a></h3>
         <p class="service-summary">${service.summary}</p>
         <div class="service-includes">
           <span>WHAT CAN BE INCLUDED</span>
@@ -75,11 +79,11 @@
           <p class="service-price-description">${service.pricing.description}</p>
         </div>
         <div>
-          <span class="service-starting-price">STARTING PRICE</span>
-          <strong class="service-price-min">From R${service.price.toLocaleString("en-ZA")}</strong>
+          <span class="service-starting-price">BASE PRICE</span>
+          <strong class="service-price-min">R${service.price.toLocaleString("en-ZA")}</strong>
         </div>
-          <a class="service-link" href="#contact" data-service="${service.title}">
-          Discuss this service <span aria-hidden="true">↗</span>
+          <a class="service-link" href="${detailsUrl}">
+          View service details <span aria-hidden="true">↗</span>
         </a>
       </article>
   `;

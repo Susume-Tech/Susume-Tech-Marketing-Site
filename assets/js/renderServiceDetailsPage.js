@@ -31,6 +31,7 @@
     document.getElementById("service-title").textContent = service.title;
     document.getElementById("service-title-2").textContent = service.title;
     document.getElementById("service-subtitle").textContent = service.subtitle;
+    document.getElementById("service-price").textContent = `R${service.price.toLocaleString("en-ZA")}`;
     document.getElementById("service-lead").textContent = service.lead;
 
     // Image & description
