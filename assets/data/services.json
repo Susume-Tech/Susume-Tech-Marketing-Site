@@ -2,13 +2,13 @@
   "static-website": {
     "number": "01",
     "price": 1250,
-    "icon": "↗",
+    "icon": "bi-code-slash",
     "category": "Websites",
     "title": "Static websites",
-    "subtitle": "A polished, responsive one-page website built with HTML and CSS.",
-    "lead": "Get a professional online presence with a single-page website that works well on phones, tablets and computers, without JavaScript functionality or complex animations.",
-    "summary": "A professional, responsive one-page website built with HTML and CSS, without JavaScript functionality or complex animations.",
-    "description": "We design and build a single-page website using semantic HTML and custom CSS, with text and brand assets supplied by you or agreed before work begins. The package includes two rounds of reasonable revisions. It does not include copywriting, logo or brand design, custom illustrations, backend contact forms, authentication, databases, a content management system, additional pages, hosting or domain registration. Extra pages, graphics, copywriting and functionality are quoted separately.",
+    "subtitle": "A polished, responsive one-page or multi-page website built with HTML and CSS.",
+    "lead": "Get a professional online presence with a single-page or multi-page website that works well on phones, tablets and computers.",
+    "summary": "A professional, responsive one-page or multi-page website built with client-side technologies like HTML, CSS, Javascript and WebAssembly.",
+    "description": "We design and build a single-page or multi-page website using semantic HTML and custom CSS, with text and brand assets supplied by you or agreed before work begins. The package does not include copywriting, logo or brand design, custom illustrations, backend contact forms, authentication, databases, a content management system, hosting or domain registration. Extra pages, graphics, copywriting and functionality are quoted separately.",
     "image": "assets/img/services/dev-first-ux.webp",
     "includes": [
       "Semantic HTML5 website with custom CSS",
@@ -18,7 +18,7 @@
     ],
     "pricing": {
       "title": "Fixed base package",
-      "description": "Covers one static HTML and CSS page, responsive layouts & basic metadata. You supply the agreed text and branding assets. Additional pages, copywriting, branding, custom graphics, forms or other functionality are quoted separately; Hosting and domain registration are not included."
+      "description": "Pricing is additive from a fixed base package. The base package covers one static HTML and CSS page, responsive layouts & basic metadata without complex logic. You supply the agreed text and branding assets. Additional pages, copywriting, branding, custom graphics, forms and other functionality are quoted as additional charges to the base price; Hosting and domain registration are not included."
     },
     "display": {
       "visible": true,
@@ -44,16 +44,6 @@
         "icon": "bi-images",
         "title": "Agreed visual assets",
         "text": "Integration of the agreed text, branding, images, icons and other supplied visual assets."
-      },
-      {
-        "icon": "bi-universal-access",
-        "title": "Accessibility and performance basics",
-        "text": "Basic accessibility considerations, image optimisation and performance considerations."
-      },
-      {
-        "icon": "bi-arrow-repeat",
-        "title": "Two revision rounds",
-        "text": "Two rounds of reasonable revisions are included."
       }
     ],
     "facts": {
@@ -66,7 +56,7 @@
   "dynamic-website": {
     "number": "02",
     "price": 5000,
-    "icon": "{ }",
+    "icon": "bi-globe",
     "category": "Websites",
     "title": "Dynamic websites & backends",
     "subtitle": "Websites with data, accounts, integrations or automated workflows.",
@@ -82,7 +72,7 @@
     ],
     "pricing": {
       "title": "Quoted around required functionality",
-      "description": "Pricing depends on the features, number of user types, data requirements, integrations and complexity of the workflows. Hosting and domain registration are not included."
+      "description": "Pricing depends on the features, number of user types, data requirements, integrations and complexity of the workflows. The base price is based on the features that are almost always present in a website with a backend. The base covers authentication, profile management, a home page and basic security and POPIA complience. Hosting and domain registration are not included."
     },
     "display": {
       "visible": true,
@@ -118,7 +108,7 @@
   "hosting-strategy": {
     "number": "03",
     "price": 800,
-    "icon": "⌁",
+    "icon": "bi-hdd-network",
     "category": "Hosting & Deployment",
     "title": "Hosting setup",
     "subtitle": "Get your existing web application and supported database online with suitable hosting providers.",
@@ -133,7 +123,7 @@
       "Domain and DNS configuration: point your existing domain to the app, verify DNS and configure HTTPS where supported"
     ],
     "pricing": {
-      "title": "Fixed setup package: R800",
+      "title": "Fixed base package",
       "description": "Includes provider selection, database setup, application deployment and domain/DNS configuration. Requires an existing domain and a deployment-ready app and supported database. Hosting, domain and recurring provider charges are separate. Database migration, application fixes, complex infrastructure, monitoring, maintenance, recovery and backup management are not included and are quoted separately."
     },
     "display": {
@@ -173,7 +163,7 @@
   "cicd-pipelines": {
     "number": "04",
     "price": 1000,
-    "icon": "⇧",
+    "icon": "bi-infinity",
     "category": "DevOps & Automation",
     "title": "CI/CD pipelines",
     "subtitle": "Automate linting, deployment and post-deployment availability checks.",
@@ -182,12 +172,12 @@
     "description": "The base package configures linting, automated deployment and an HTTP availability check after deployment using GitHub Actions, GitLab CI or another agreed platform. It assumes one repository, one application, one deployment target, one production environment, a working build process and an existing availability-check endpoint. It does not include writing tests, implementing a health endpoint, database connectivity checks, infrastructure provisioning, multiple environments, rollback or advanced deployment strategies. Existing test automation is available as an optional add-on; test implementation and other additions are scoped and quoted separately. Integration testing is not included.",
     "image": "assets/img/services/cicd-cloud-deployment.webp",
     "includes": [
-      "Linting: select and configure a suitable linter; block deployment if linting fails",
-      "Post-deployment health checks: check an existing application URL and fail if it does not respond within the agreed timeout",
+      "Linting: select and configure a suitable linter; block deployment according to agreed rules",
+      "Health checks: hit application health endpoints if they exist or otherwise, check a known route and fail if the application is non-responsive",
       "Deployment automation: deploy from agreed repository branches, connect the hosting, configure secrets and environment variables, verify deployment, and provide workflow documentation and handover"
     ],
     "pricing": {
-      "title": "Fixed base package: R1,000",
+      "title": "Fixed base package",
       "description": "Includes linting, post-deployment HTTP checks and automated deployment. Assumes one repository, application, production environment and target, with an existing build process and HTTP endpoint. Existing test automation is available as an optional add-on; writing tests, advanced deployment strategies and additional environments are quoted separately. Integration tests, infrastructure provisioning and rollback are not included."
     },
     "display": {

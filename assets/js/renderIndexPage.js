@@ -64,7 +64,7 @@
         <div class="service-card-top">
           <span class="service-number">${service.number}</span>
           <a class="service-icon-link" href="${detailsUrl}" aria-label="View details for ${service.title}">
-            <span class="service-icon" aria-hidden="true">${service.icon}</span>
+            <span class="service-icon" aria-hidden="true"><i class="bi ${service.icon} flex-shrink-0"></i></span>
           </a>
         </div>
         <h3><a href="${detailsUrl}">${service.title}</a></h3>
