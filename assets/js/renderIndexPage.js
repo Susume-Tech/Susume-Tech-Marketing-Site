@@ -3,7 +3,7 @@
  */
 (function () {
     document.addEventListener("DOMContentLoaded", () => {
-        const container = document.getElementById("services-container");
+        const container = document.getElementById("serviceGrid");
         if (!container) return;
 
         fetch("assets/data/services.json")
@@ -57,31 +57,35 @@
     }
 
     function buildCard(key, service, delay) {
-        const icon = service.features?.[0]?.icon || "bi-code-slash";
+        const detailsUrl = `service-details.html?service=${encodeURIComponent(key)}`;
 
         return `
-    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="${delay}">
-      <div class="service-card">
-        <a href="service-details.html?service=${key}" class="service-icon">
-          <i class="bi ${icon}"></i>
-        </a>
-
-        <h4>
-          <a href="service-details.html?service=${key}">
-            ${service.title}
+      <article class="service-card" id="${key}" data-aos="fade-up" data-aos-delay="${delay}">
+        <div class="service-card-top">
+          <span class="service-number">${service.number}</span>
+          <a class="service-icon-link" href="${detailsUrl}" aria-label="View details for ${service.title}">
+            <span class="service-icon" aria-hidden="true"><i class="bi ${service.icon} flex-shrink-0"></i></span>
           </a>
-        </h4>
-
-        <p  style="display: none;">${service.lead}</p>
-
-        ${service._display.badge ? `<div class="service-badge">${service._display.badge}</div>` : ""}
-
-        <a href="service-details.html?service=${key}" class="service-link">
-          <span>Learn More</span>
-          <i class="bi bi-arrow-right"></i>
+        </div>
+        <h3><a href="${detailsUrl}">${service.title}</a></h3>
+        <p class="service-summary">${service.summary}</p>
+        <div class="service-includes">
+          <span>WHAT CAN BE INCLUDED</span>
+          <ul>${service.includes.map(item => `<li>${item}</li>`).join("")}</ul>
+        </div>
+        <div class="service-price">
+          <span>HOW PRICING WORKS</span>
+          <strong class="service-price-basis">${service.pricing.title}</strong>
+          <p class="service-price-description">${service.pricing.description}</p>
+        </div>
+        <div>
+          <span class="service-starting-price">BASE PRICE</span>
+          <strong class="service-price-min">R${service.price.toLocaleString("en-ZA")}</strong>
+        </div>
+          <a class="service-link" href="${detailsUrl}">
+          View service details <span aria-hidden="true">↗</span>
         </a>
-      </div>
-    </div>
+      </article>
   `;
     }
 
